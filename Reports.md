@@ -57,14 +57,52 @@ Link to study
 ### Improve Proposal with Vissarion's comment.
 * [ ] List  some algorithms from Boost Geometry that need to compare distances.
 * [ ] A similar problem we could study is the compare azimuths. Given p1, p2, q1, q2 we want to compare azimuth(p1,p2) vs. azimuth (q1,q2). The result again will be {larger than, less than, equal}. This problem appear in relational operations in Boost Geometry.Find places in the library that need to compare two azimuths.
-* [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following:
+* [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following.
+### Getting start with Boost
+* OS: Linux Unbuntu 16.04
+* Boost: Boost 1.64.0
+* Path: ~/GSoC17/boost_1_64_0
 
+Compile code with the following command:
+```
+c++ -I ~/GSoC17/boost_1_64_0 example.cpp -o example
+```
+To test the result, type:
+```
+./example
+```
+### Test spherical comparable distance
+The test code is [test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
+
+The compiled command is:
+```
+c++ -I ~/GSoC17/boost_1_64_0 test_spherical_comparable_distance.cpp -o test_spherical_comparable_distance
+```
+
+The simple result is;
+```
+rylynnn@rylynnn:~/GSoC17$ ./out
+distance:17
+comparable_distance:1
+```
 ## Week 2
 ### Discuss and Refine the Project Goal 2
 * [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
 * [x] Learn to debug with GDB.
 * [ ] Feedback the result of debug.
-
+### Debug buffer
+The target code is [debug_buffer.cpp](https://gist.github.com/Rylynnn/2a3934998f703313eb8bbaa501d63828).
+the command of debug:
+```
+g++ -I ~/GSoC17/boost_1_64_0 -g debug_buffer.cpp -o debug_buffer
+gdb debug_buffer
+(gdb)b 44
+(gdb)s
+(gdb)n
+(gdb)l
+(gdb)q
+```
+The result is [debug_buffer_result.txt]https://gist.github.com/Rylynnn/2dce2cc8dfeaf3cee48356f99ce4c9d5.
 # Week 3
 # Week 4
 # Week 5
