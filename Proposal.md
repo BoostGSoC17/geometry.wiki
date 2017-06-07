@@ -4,13 +4,13 @@
 * [Proposal Doc](#proposal-doc)
 
 # Personal Detail
-Name: Ruoyun Jing
-College/University: Northwest University
-Course/Major: Software Engineering
-Degree Program: Bachelor of Engineering
-Email: jingry0321@163.com
-Homepage: https://github.com/Rylynnn
-Availability:
+* Name: Ruoyun Jing
+* College/University: Northwest University
+* Course/Major: Software Engineering
+* Degree Program: Bachelor of Engineering
+* Email: jingry0321@163.com
+* Homepage: https://github.com/Rylynnn
+* Availability:
 I will spend at least 40 hours a week for the work. I do not have any conflicts during the official coding periods, because my semester course will ended by the end of April. If time permits, I will try to make efforts doing more work beyond my proposal. Furthermore,I am willing to keep contributing to Boost and Boost.Geometry after this GSoC period.
 
 # Project Introduction
