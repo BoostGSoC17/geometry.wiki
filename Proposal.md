@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Personal Detail](#personal-detal)
+* [Personal Detail](#personal-detail)
 * [Project Introduction](#project-introduction)
 * [Proposal Doc](#proposal-doc)
 
