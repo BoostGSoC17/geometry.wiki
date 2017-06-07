@@ -44,7 +44,8 @@ Link to study
 * [x] Learn C++ meta programming.
 * [x] Learn Boost.Geometry functions with [documents](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/index.html) 
 * [x] Learn Boost.Geometry [Contribution Tutorial](https://github.com/boostorg/geometry/wiki/Contribution-Tutorial).
-* [ ] Learn knowledge of geodesic from differential geometry and map projection.**Delete**
+
+~~* [ ] Learn knowledge of geodesic from differential geometry and map projection.~~
 * [x] Make a wiki page (TODO lists and weekly reports).
 ### Learn C++ meta programming
 
