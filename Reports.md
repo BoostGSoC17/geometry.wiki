@@ -7,7 +7,10 @@
     * [Previous Work](#previous-work)
     * [Learn C++ meta programming](#learn-C++-meta-programming)
 * [Week 1](#week-1)
+    * [Discuss and Refine the Project Goal 1](#discuss-and-refine-the-project-goal-1)
+    * [Improve Proposal with Vissarion's comment.](#improve-proposal-with-vissarion's-comment.)
 * [Week 2](#week-2)
+    * [Discuss and Refine the Project Goal 2](#discuss-and-refine-the-project-goal-2)
 * [Week 3](#week-3)
 * [Week 4](#week-4)
 * [Week 5](#week-5)
@@ -46,7 +49,7 @@ Link to study
 ### Learn C++ meta programming
 
 ## Week 1
-### Discuss and Refine the Project Goal
+### Discuss and Refine the Project Goal 1
 * [x]  Write a simple program using Boost.Geometry to show the performance(maybe in running times and memory used)between the performance of spherical distance computation vs. the comparable distance.[test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
 * [ ] Improve the test tasks.
 * [ ] Improve Proposal with Vissarion's comment.
@@ -56,8 +59,9 @@ Link to study
 * [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following:
 
 ## Week 2
-### Discuss and Refine the Project Goal
+### Discuss and Refine the Project Goal 2
 * [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
+* [x] Learn to debug with GDB.
 * [ ] Feedback the result of debug.
 
 # Week 3
