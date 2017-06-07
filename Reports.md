@@ -5,6 +5,7 @@
     * [Study git branching model & commands](#study-git-branching-model-&-commands)
 * [Bonding](#bonding)
     * [Previous Work](#previous-work)
+    * [Learn C++ meta programming](#learn-C++-meta-programming)
 * [Week 1](#week-1)
 * [Week 2](#week-2)
 * [Week 3](#week-3)
@@ -40,10 +41,25 @@ Link to study
 * [x] Learn C++ meta programming.
 * [x] Learn Boost.Geometry functions with [documents](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/index.html) 
 * [x] Learn Boost.Geometry [Contribution Tutorial](https://github.com/boostorg/geometry/wiki/Contribution-Tutorial).
-* [ ] Learn knowledge of geodesic from differential geometry and map projection.(Delete)
+* [ ] Learn knowledge of geodesic from differential geometry and map projection.**Delete**
 * [x] Make a wiki page (TODO lists and weekly reports).
-# Week 1
-# Week 2
+### Learn C++ meta programming
+
+## Week 1
+### Discuss and Refine the Project Goal
+* [x]  Write a simple program using Boost.Geometry to show the performance(maybe in running times and memory used)between the performance of spherical distance computation vs. the comparable distance.[test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
+* [ ] Improve the test tasks.
+* [ ] Improve Proposal with Vissarion's comment.
+### Improve Proposal with Vissarion's comment.
+* [ ] List  some algorithms from Boost Geometry that need to compare distances.
+* [ ] A similar problem we could study is the compare azimuths. Given p1, p2, q1, q2 we want to compare azimuth(p1,p2) vs. azimuth (q1,q2). The result again will be {larger than, less than, equal}. This problem appear in relational operations in Boost Geometry.Find places in the library that need to compare two azimuths.
+* [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following:
+
+## Week 2
+### Discuss and Refine the Project Goal
+* [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
+* [ ] Feedback the result of debug.
+
 # Week 3
 # Week 4
 # Week 5
