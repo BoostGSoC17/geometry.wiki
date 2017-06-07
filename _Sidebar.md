@@ -1,4 +1,4 @@
-### GSoC 2017 Filtering of compare distance predicates
+### GSoC17 Boost.Geometry
 * [Proposal]
 * [Branch]
 * [Reports]
