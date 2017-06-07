@@ -55,7 +55,7 @@ Link to study
 * [ ] Improve the test tasks.
 * [ ] Improve Proposal with Vissarion's comment.
 ### Improve Proposal with Vissarion's comment.
-* [ ] List  some algorithms from Boost Geometry that need to compare distances.
+* [ ] List some algorithms from Boost Geometry that need to compare distances.
 * [ ] A similar problem we could study is the compare azimuths. Given p1, p2, q1, q2 we want to compare azimuth(p1,p2) vs. azimuth (q1,q2). The result again will be {larger than, less than, equal}. This problem appear in relational operations in Boost Geometry.Find places in the library that need to compare two azimuths.
 * [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following.
 ### Getting start with Boost
@@ -90,6 +90,7 @@ comparable_distance:1
 * [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
 * [x] Learn to debug with GDB.
 * [ ] Feedback the result of debug.
+* [ ] Learn the implement of comparable_ditance with GDB.
 ### Debug buffer
 The target code is [debug_buffer.cpp](https://gist.github.com/Rylynnn/2a3934998f703313eb8bbaa501d63828).
 the command of debug:
