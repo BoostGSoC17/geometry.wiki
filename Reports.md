@@ -92,6 +92,7 @@ comparable_distance:1ms
 * [ ] Feedback the result of debug.
 * [ ] Learn the implement of comparable_ditance with GDB.
 ### Debug buffer
+Using GDB not to find a bug but to see the execution of the program and understand what functions are called.
 The target code is [debug_buffer.cpp](https://gist.github.com/Rylynnn/2a3934998f703313eb8bbaa501d63828).
 the command of debug:
 ```
@@ -103,7 +104,7 @@ gdb debug_buffer
 (gdb)l
 (gdb)q
 ```
-The result is [debug_buffer_result.txt]https://gist.github.com/Rylynnn/2dce2cc8dfeaf3cee48356f99ce4c9d5.
+The result is [debug_buffer_result.txt](https://gist.github.com/Rylynnn/2dce2cc8dfeaf3cee48356f99ce4c9d5).
 # Week 3
 # Week 4
 # Week 5
