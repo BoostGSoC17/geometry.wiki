@@ -82,8 +82,8 @@ c++ -I ~/GSoC17/boost_1_64_0 test_spherical_comparable_distance.cpp -o test_sphe
 The simple result is;
 ```
 rylynnn@rylynnn:~/GSoC17$ ./out
-distance:17
-comparable_distance:1
+distance:17ms
+comparable_distance:1ms
 ```
 ## Week 2
 ### Discuss and Refine the Project Goal 2
