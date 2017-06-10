@@ -89,7 +89,7 @@ comparable_distance:1ms
 ### Discuss and Refine the Project Goal 2
 * [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
 * [x] Learn to debug with GDB.
-* [ ] Feedback the result of debug.
+* [x] Feedback the result of debug.
 * [ ] Learn the implement of comparable_ditance with GDB.
 ### Debug buffer
 Using GDB not to find a bug but to see the execution of the program and understand what functions are called.
