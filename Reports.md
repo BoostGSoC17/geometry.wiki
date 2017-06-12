@@ -52,7 +52,7 @@ Link to study
 ## Week 1
 ### Discuss and Refine the Project Goal 1
 * [x]  Write a simple program using Boost.Geometry to show the performance(maybe in running times and memory used)between the performance of spherical distance computation vs. the comparable distance.[test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
-* [ ] Improve the test tasks.
+* [x] Improve the test tasks.
 * [ ] Improve Proposal with Vissarion's comment.
 ### Improve Proposal with Vissarion's comment.
 * [ ] List some algorithms from Boost Geometry that need to compare distances.
@@ -90,7 +90,7 @@ comparable_distance:1ms
 * [x] Debug this [the buffer algorithm can be used to create a buffer of a linestring, a multi point, a multi polygon](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/geometry/reference/algorithms/buffer/buffer_7_with_strategies.html#geometry.reference.algorithms.buffer.buffer_7_with_strategies.examples) with GDB
 * [x] Learn to debug with GDB.
 * [x] Feedback the result of debug.
-* [ ] Learn the implement of comparable_ditance with GDB.
+* [x] Learn the implement of comparable_ditance with GDB.
 ### Debug buffer
 Using GDB not to find a bug but to see the execution of the program and understand what functions are called.
 The target code is [debug_buffer.cpp](https://gist.github.com/Rylynnn/2a3934998f703313eb8bbaa501d63828).
