@@ -40,7 +40,7 @@ Link to study
 ## Bonding
 ### Previous Work
 * [x] Continue improve [Proposal](https://docs.google.com/document/d/1wj9xPSmdehh9MzE-3MGHMu7cwMhDPASUEvU9pJbrW7k/edit?usp=sharing).
-* [ ] Finish fix the test code review from Zheng Luo.
+* [x] Finish fix the test code review from Zheng Luo.
 * [x] Learn C++ meta programming.
 * [x] Learn Boost.Geometry functions with [documents](http://www.boost.org/doc/libs/1_64_0/libs/geometry/doc/html/index.html) 
 * [x] Learn Boost.Geometry [Contribution Tutorial](https://github.com/boostorg/geometry/wiki/Contribution-Tutorial).
