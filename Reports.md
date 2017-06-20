@@ -146,7 +146,7 @@ https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/examp
 * [x] Create the branch and pull the work to github.
 * [comparable_geographic_distance.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/comparable_geographic_distance.hpp) in geometry/include/boost/geometry/algorithms.
 * [test_geographic.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_geographic.cpp) in geometry/example.
-* test_geographic.cpp use vincenty strategy to calculate strategy. [comparable_distance](https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/example/test/comparable_distance.cpp) use [haversine](https://github.com/boostorg/geometry/blob/develop/include/boost/geometry/strategies/spherical/distance_haversine.hpp#L88) to avoid sqrt, asin etc. I implement comparable_geographic_distance.hpp, which is similiar to [comparable_distance_interface.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/detail/comparable_distance/interface.hpp)
+* test_geographic.cpp use vincenty strategy to calculate strategy. [comparable_distance](https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/example/test/comparable_distance.cpp) from Vissarion use [haversine](https://github.com/boostorg/geometry/blob/develop/include/boost/geometry/strategies/spherical/distance_haversine.hpp#L88) to avoid sqrt, asin etc. I implement comparable_geographic_distance.hpp, which is similiar to [comparable_distance_interface.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/detail/comparable_distance/interface.hpp)
 
 # Week 4
 # Week 5
