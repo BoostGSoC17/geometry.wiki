@@ -54,9 +54,9 @@ Link to study
 * [x]  Write a simple program using Boost.Geometry to show the performance(maybe in running times and memory used)between the performance of spherical distance computation vs. the comparable distance.[test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
 * [x] Improve the test tasks.
 * [ ] Improve Proposal with Vissarion's comment.
-### Improve Proposal with Vissarion's comment.
+### Improve Proposal with Vissarion's comment 1
 * [ ] List some algorithms from Boost Geometry that need to compare distances.
-* [ ] A similar problem we could study is the compare azimuths. Given p1, p2, q1, q2 we want to compare azimuth(p1,p2) vs. azimuth (q1,q2). The result again will be {larger than, less than, equal}. This problem appear in relational operations in Boost Geometry.Find places in the library that need to compare two azimuths.
+* [x] A similar problem we could study is the compare azimuths. Given p1, p2, q1, q2 we want to compare azimuth(p1,p2) vs. azimuth (q1,q2). The result again will be {larger than, less than, equal}. This problem appear in relational operations in Boost Geometry.Find places in the library that need to compare two azimuths.
 * [x] Read and learn a [Link](https://www.cs.cmu.edu/~quake/robust.html), which not directly related but a useful reference for filtering in computational geometry is the following.
 ### Getting start with Boost
 * OS: Linux Unbuntu 16.04
@@ -105,7 +105,49 @@ gdb debug_buffer
 (gdb)q
 ```
 The result is [debug_buffer_result.txt](https://gist.github.com/Rylynnn/2dce2cc8dfeaf3cee48356f99ce4c9d5).
+### Implement the test tasks
+#### Test spherical comparable distance
+The test code is [test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/617954a50d6f15457acc031dfb4cc68a/revisions#diff-66c88763ae3e1f374cc6727a2ae921c4R15)
+
+The compiled command is:
+```
+c++ -I ~/GSoC17/boost_1_64_0 test_spherical_comparable_distance.cpp -o test_spherical_comparable_distance
+```
+
+The simple result is;
+```
+rylynnn@rylynnn:~/GSoC17$ ./out
+distance:17ms
+comparable_distance:1ms
+```
+### Improve the test case
+* Create test case with [test_task_cd.cpp](https://gist.github.com/Rylynnn/ac996c516a81453c8aefda0d4235ab89).
+* Test the updated code [test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/dc0c7b175744d7d4807cc95848141389)
+* Here is the input data[testcase_cd.out](https://gist.github.com/Rylynnn/2aec401077c2861cba5403d6fb537765) for test, and the output data [testresult_cd.out](https://gist.github.com/Rylynnn/0c1637bafd0d3eaf0e605300a2d1f545) for test.
+* Change to divide by CLOCKS_PER_SEC to get seconds. if you do not divide with CLOCKS_PER_SEC you are actually counting cpu clocks i.e. no secs or msec.
+* Add loops to make timing not looks small.
 # Week 3
+### Improve Proposal with Vissarion's comment 2
+* [ ]  See for [example](https://github.com/boostorg/geometry/blob/develop/include/boost/geometry/strategies/geographic/intersection.hpp#L336) where we test if two points are on the same side of some geodesic segment. 
+* [x] Learn [Spherical trigonometry](https://en.wikipedia.org/wiki/Spherical_trigonometry).
+* [x] Learn [Geographic coordinate system](https://en.wikipedia.org/wiki/Geographic_coordinate_system)
+* [x] Learn [Haversine formula](https://en.wikipedia.org/wiki/Haversine_formula).
+### Implement the test_geographic file
+#### Implement test_geographic.cpp
+* [x] Implement the test file to compare the distance of segment p1,p2 to segment
+p3,p4. I test two cases one with distance and one with compare
+distance. make the consistency print.
+* [x] And note the change of how to correctly compute time!
+* [x] Create a file to test your implementation using a file similar to
+https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/example/test/comparable_distance.cpp
+* [x] Be sure that the consistency test is true. Of course there could be cases where that test is not true but this will be the next task.
+#### Implement comparable_geographic_distance.hpp
+* [x] Implement comparable_geographic_distance.hpp
+* [x] Create the branch and pull the work to github.
+* [comparable_geographic_distance.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/comparable_geographic_distance.hpp) in geometry/include/boost/geometry/algorithms.
+* [test_geographic.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_geographic.cpp) in geometry/example.
+* test_geographic.cpp use vincenty strategy to calculate strategy. [comparable_distance](https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/example/test/comparable_distance.cpp) use [haversine](https://github.com/boostorg/geometry/blob/develop/include/boost/geometry/strategies/spherical/distance_haversine.hpp#L88) to avoid sqrt, asin etc. I implement comparable_geographic_distance.hpp, which is similiar to [comparable_distance_interface.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/detail/comparable_distance/interface.hpp)
+
 # Week 4
 # Week 5
 # Week 6
