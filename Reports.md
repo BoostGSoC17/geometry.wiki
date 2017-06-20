@@ -120,7 +120,7 @@ rylynnn@rylynnn:~/GSoC17$ ./out
 distance:17ms
 comparable_distance:1ms
 ```
-### Improve the test case
+#### Improve the test case
 * Create test case with [test_task_cd.cpp](https://gist.github.com/Rylynnn/ac996c516a81453c8aefda0d4235ab89).
 * Test the updated code [test_spherical_comparable_distance.cpp](https://gist.github.com/Rylynnn/dc0c7b175744d7d4807cc95848141389)
 * Here is the input data[testcase_cd.out](https://gist.github.com/Rylynnn/2aec401077c2861cba5403d6fb537765) for test, and the output data [testresult_cd.out](https://gist.github.com/Rylynnn/0c1637bafd0d3eaf0e605300a2d1f545) for test.
