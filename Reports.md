@@ -8,11 +8,18 @@
     * [Learn C++ meta programming](#learn-C++-meta-programming)
 * [Week 1](#week-1)
     * [Discuss and Refine the Project Goal 1](#discuss-and-refine-the-project-goal-1)
-    * [Improve Proposal with Vissarion's comment.](#improve-proposal-with-vissarion's-comment.)
+    * [Improve Proposal with Vissarion's comment 1](#improve-Proposal-with-Vissarion's-comment-1)
+    * [Getting start with Boost](#getting-start-with-Boost)
+    * [Test spherical comparable distance](test-spherical-comparable-distance)
 * [Week 2](#week-2)
     * [Discuss and Refine the Project Goal 2](#discuss-and-refine-the-project-goal-2)
+    * [Debug buffer](#debug-buffer)
+    * [Implement the test tasks](#implement-the-test-tasks)
 * [Week 3](#week-3)
+    * [Improve Proposal with Vissarion's comment 2](#improve-Proposal-with-Vissarion's-comment-2)
+    * [Implement the test_geographic file](#implement-the-test_geographic-file)
 * [Week 4](#week-4)
+    * [Implement a function compare_length_of_two_segments](#implement-a-function-compare_length_of_two_segments)
 * [Week 5](#week-5)
 * [Week 6](#week-6)
 * [Week 7](#week-7)
@@ -150,6 +157,28 @@ https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/examp
 * test_geographic.cpp use vincenty strategy to calculate strategy. [comparable_distance](https://github.com/vissarion/geometry/blob/feature/comparable_distance_geo/example/test/comparable_distance.cpp) from Vissarion use [haversine](https://github.com/boostorg/geometry/blob/develop/include/boost/geometry/strategies/spherical/distance_haversine.hpp#L88) to avoid sqrt, asin etc. I implement comparable_geographic_distance.hpp, which is similiar to [comparable_distance_interface.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/algorithms/detail/comparable_distance/interface.hpp)
 
 # Week 4
+### Implement a function compare_length_of_two_segments
+#### Implementation
+* [x] Implement a function compara_length_of two_segments(p1, p2, p3, p4).
+* [x] Compute lehgth of p1, p2 and the length of p3, p4 using Euclidean distance and return the result of comparion.
+* [x] Use 2D geographic points.
+#### Report and expandation
+* [x] Implement and test also two other methods instead of pythagoras.
+* haversine 
+* local earth approximation as a flat. should be implemented from [here](http://www.edwilliams.org/avform.htm#flat), and used in the special case when p1=p3 that is when the two segments have a common endpoint. 
+* [x] Create several examples to test for this case and observe where inconsistencies appear.
+* [x] Keep the cartesian version
+* [x] Fix the problems with indentation in your file
+* Fix the problem with add the following command in ~/.vimrc:
+```
+set expandtab
+```
+then command
+```
+:retab!
+```
+* [x] Use comments in code, keep them short but descriptive
+
 # Week 5
 # Week 6
 # Week 7
