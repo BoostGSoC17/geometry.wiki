@@ -207,13 +207,14 @@ Issue from learning:
 * [flat_approximation.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/flat_approximation.hpp)
 * [cartesine_distance.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/cartesine_distance.hpp)
 # Week 6
+### Improve Proposal with Vissarion's comment 3
+* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
+* We can not Calculate with The Area of a Sector of an Ellipse for:
+> On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
 ### Learn and optimize Andoyer distance 
 #### Goal
 * [ ] Could we chop out some trigonometric or other functions to create a comparable andoyer?
-* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
 #### Report
-* We can not Calculate with The Area of a Sector of an Ellipse for:
-> On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
 * _http://nacc.upc.es/tierra/node16.html_ I can not open this link.
 * _http://sci.tech-archive.net/Archive/sci.geo.satellite-nav/2004-12/2724.html_ I can not understand the formulas, do they write in LeTaX?
 * _http://home.att.net/~srschmitt/great_circle_route.html_ I can not open this link too.
