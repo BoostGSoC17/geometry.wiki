@@ -24,6 +24,7 @@
     * [Improve a function compare_length_of_two_segments](#improve-a-function-compare_length_of_two_segments)
     * [Implement compare_distance headers](#implement-compare_distance-headers)
 * [Week 6](#week-6)
+    * [Improve Proposal with Vissarion's comment 3](#improve-Proposal-with-Vissarion's-comment-3)
     * [Learn and optimize Andoyer distance](#Learn-and-optimize-andoyer-distance)
 * [Week 7](#week-7)
 * [Week 8](#week-8)
