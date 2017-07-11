@@ -2,6 +2,9 @@
 
 [BoostGSoC17/geometry](https://github.com/BoostGSoC17/geometry)
 
+#### Formal Branch
+
+[feature/filter](https://github.com/BoostGSoC17/geometry/tree/feature/filter)
 
 ### Programming Compentency Test
 
