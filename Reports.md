@@ -21,7 +21,7 @@
 * [Week 4](#week-4)
     * [Implement a function compare_length_of_two_segments](#implement-a-function-compare_length_of_two_segments)
 * [Week 5](#week-5)
-    * [Implement compare_distance headers](#implement-compare_distance-headers)
+    * [Improve a function compare_length_of_two_segments](#improve-a-function-compare_length_of_two_segments)
     * [Implement compare_distance headers](#implement-compare_distance-headers)
 * [Week 6](#week-6)
     * [Learn and optimize Andoyer distance](#Learn-and-optimize-andoyer-distance)
@@ -183,6 +183,11 @@ then command
 * [x] Use comments in code, keep them short but descriptive
 
 # Week 5
+### Improve a function compare_length_of_two_segments
+* [x] Learn Geodesic calculations about reduced length, geodesic scale, area from [Link](https://geographiclib.sourceforge.io/html/classGeographicLib_1_1Geodesic.html)
+> reduced length. If we fix the first point and increase azi1 by dazi1 (radians), the second point is displaced m12 dazi1 in the direction azi2 + 90°. The quantity m12 is called the "reduced length" and is symmetric under interchange of the two points. On a curved surface the reduced length obeys a symmetry relation, m12 + m21 = 0. On a flat surface, we have m12 = s12. The ratio s12/m12 gives the azimuthal scale for an azimuthal equidistant projection.
+geodesic scale. Consider a reference geodesic and a second geodesic parallel to this one at point 1 and separated by a small distance dt. The separation of the two geodesics at point 2 is M12 dt where M12 is called the "geodesic scale". M21 is defined similarly (with the geodesics being parallel at point 2). On a flat surface, we have M12 = M21 = 1. The quantity 1/M12 gives the scale of the Cassini-Soldner projection.
+area. The area between the geodesic from point 1 to point 2 and the equation is represented by S12; it is the area, measured counter-clockwise, of the geodesic quadrilateral with corners (lat1,lon1), (0,lon1), (0,lon2), and (lat2,lon2). It can be used to compute the area of any simple geodesic polygon.
 ### Implement compare_distance headers 
 #### Learn Guidelines for Developers
 Link: https://github.com/boostorg/geometry/wiki/Guidelines-for-Developers
@@ -196,11 +201,6 @@ Issue from learning:
 > T const* t;
 > T const* const t;
 > ```
-#### Improve a function compare_length_of_two_segments
-* [x] Learn Geodesic calculations about reduced length, geodesic scale, area from [Link](https://geographiclib.sourceforge.io/html/classGeographicLib_1_1Geodesic.html)
-> reduced length. If we fix the first point and increase azi1 by dazi1 (radians), the second point is displaced m12 dazi1 in the direction azi2 + 90°. The quantity m12 is called the "reduced length" and is symmetric under interchange of the two points. On a curved surface the reduced length obeys a symmetry relation, m12 + m21 = 0. On a flat surface, we have m12 = s12. The ratio s12/m12 gives the azimuthal scale for an azimuthal equidistant projection.
-geodesic scale. Consider a reference geodesic and a second geodesic parallel to this one at point 1 and separated by a small distance dt. The separation of the two geodesics at point 2 is M12 dt where M12 is called the "geodesic scale". M21 is defined similarly (with the geodesics being parallel at point 2). On a flat surface, we have M12 = M21 = 1. The quantity 1/M12 gives the scale of the Cassini-Soldner projection.
-area. The area between the geodesic from point 1 to point 2 and the equation is represented by S12; it is the area, measured counter-clockwise, of the geodesic quadrilateral with corners (lat1,lon1), (0,lon1), (0,lon2), and (lat2,lon2). It can be used to compute the area of any simple geodesic polygon.
 #### Implement compare_distance headers
 * [compare_length_andoyer.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_andoyer.hpp)
 * [compare_length_haversine.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_haversine.hpp)
