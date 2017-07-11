@@ -21,7 +21,10 @@
 * [Week 4](#week-4)
     * [Implement a function compare_length_of_two_segments](#implement-a-function-compare_length_of_two_segments)
 * [Week 5](#week-5)
+    * [Implement compare_distance headers](#implement-compare_distance-headers)
+    * [Implement compare_distance headers](#implement-compare_distance-headers)
 * [Week 6](#week-6)
+    * [Learn and optimize Andoyer distance](#Learn-and-optimize-andoyer-distance)
 * [Week 7](#week-7)
 * [Week 8](#week-8)
 * [Week 9](#week-9)
@@ -180,7 +183,47 @@ then command
 * [x] Use comments in code, keep them short but descriptive
 
 # Week 5
+### Implement compare_distance headers 
+#### Learn Guidelines for Developers
+Link: https://github.com/boostorg/geometry/wiki/Guidelines-for-Developers
+Issue from learning:
+* Do not know the meaning of
+> References and pointers should be formatted emphasizing type, not syntax:
+> ```
+> T const& t;
+> T* t;
+> T* const t;
+> T const* t;
+> T const* const t;
+> ```
+#### Improve a function compare_length_of_two_segments
+* [x] Learn Geodesic calculations about reduced length, geodesic scale, area from [Link](https://geographiclib.sourceforge.io/html/classGeographicLib_1_1Geodesic.html)
+> reduced length. If we fix the first point and increase azi1 by dazi1 (radians), the second point is displaced m12 dazi1 in the direction azi2 + 90°. The quantity m12 is called the "reduced length" and is symmetric under interchange of the two points. On a curved surface the reduced length obeys a symmetry relation, m12 + m21 = 0. On a flat surface, we have m12 = s12. The ratio s12/m12 gives the azimuthal scale for an azimuthal equidistant projection.
+geodesic scale. Consider a reference geodesic and a second geodesic parallel to this one at point 1 and separated by a small distance dt. The separation of the two geodesics at point 2 is M12 dt where M12 is called the "geodesic scale". M21 is defined similarly (with the geodesics being parallel at point 2). On a flat surface, we have M12 = M21 = 1. The quantity 1/M12 gives the scale of the Cassini-Soldner projection.
+area. The area between the geodesic from point 1 to point 2 and the equation is represented by S12; it is the area, measured counter-clockwise, of the geodesic quadrilateral with corners (lat1,lon1), (0,lon1), (0,lon2), and (lat2,lon2). It can be used to compute the area of any simple geodesic polygon.
+#### Implement compare_distance headers
+* [compare_length_andoyer.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_andoyer.hpp)
+* [compare_length_haversine.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_haversine.hpp)
+* [flat_approximation.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/flat_approximation.hpp)
+* [cartesine_distance.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/cartesine_distance.hpp)
 # Week 6
+### Learn and optimize Andoyer distance 
+#### Goal
+* [ ] Could we chop out some trigonometric or other functions to create a comparable andoyer?
+* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
+#### Report
+* We can not Calculate with The Area of a Sector of an Ellipse for:
+> On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
+* _http://nacc.upc.es/tierra/node16.html_ I can not open this link.
+* _http://sci.tech-archive.net/Archive/sci.geo.satellite-nav/2004-12/2724.html_ I can not understand the formulas, do they write in LeTaX?
+* _http://home.att.net/~srschmitt/great_circle_route.html_ I can not open this link too.
+* _http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm_ I read this paper, but did not find the implement of andoyer distance, could you explain them for me? BTW I know the implement of ellipse model, could you please check the correctness?
+* _https://futureboy.us/frinksamp/navigation.frink_ The first implementation of this page is vincenty, but the following function does not same as what andoyer_inverse.hpp wrote in Boost.Geometry, I did not figure out the formula of andoyer, so I tried to read these two codes to understand, but I failed, could you help me about this?
+* _http://www.voidware.com/earthdist.html_ I can not open this link too.
+* _http://www.dtic.mil/docs/citations/AD0627893_
+* _http://www.dtic.mil/docs/citations/AD703541_
+This two papers were so long, so I just browse them for a short time, do I need to learn them, or could you please
+help me to learn andoyer from them?
 # Week 7
 # Week 8
 # Week 9
