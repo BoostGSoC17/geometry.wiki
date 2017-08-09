@@ -25,10 +25,14 @@
     * [Implement compare_distance headers](#implement-compare_distance-headers)
 * [Week 6](#week-6)
     * [Improve Proposal with Vissarion's comment 3](#improve-proposal-with-vissarions-comment-3)
-    * [Learn and optimize Andoyer distance](#Learn-and-optimize-andoyer-distance)
+    * [Learn and optimize Andoyer distance 1](#Learn-and-optimize-andoyer-distance-1)
 * [Week 7](#week-7)
+    * [Test Approximations](#test-approximations)
+    
 * [Week 8](#week-8)
 * [Week 9](#week-9)
+    * [Improve flat_approximation](#improve-flat_approximation)
+    * [Learn and optimize Andoyer distance 2](#Learn-and-optimize-andoyer-distance-2)
 * [Week 10](#week-10)
 * [Week 11](#week-11)
 * [Week 12](#week-12)
@@ -212,7 +216,7 @@ Issue from learning:
 * [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
 * We can not Calculate with The Area of a Sector of an Ellipse for:
 > On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
-### Learn and optimize Andoyer distance 
+### Learn and optimize Andoyer distance 1
 #### Goal
 * [ ] Could we chop out some trigonometric or other functions to create a comparable andoyer?
 #### Report
@@ -227,8 +231,52 @@ Issue from learning:
 This two papers were so long, so I just browse them for a short time, do I need to learn them, or could you please
 help me to learn andoyer from them?
 # Week 7
+### Test Approximations
+#### Report
+All the test files are [here](https://github.com/BoostGSoC17/geometry/tree/feature/filter/example/test_approximation/test_begin_equator)
+
+For Haversin:
+Before I  started the work of testing:
+I studied Haversine formula, as we know that haversin(θ) = sin2(θ/2) is monotonicallly 
+increaseing with θ in (0,π), then we can see the haversine formula:
+![haversine](https://wikimedia.org/api/rest_v1/media/math/render/svg/47a496cca1b6d57e0ae7b462c1678660392d1057)
+In spherical model, r is constant value, and we calculate the length of two points, value d / r 
+will always in the range of (0,π), so we can simply approximately calculate length by haversine,
+and we need to find the point when haversine calculation different from vincenty calculation.
+
+I tried to create example, I fixed the first segment's starting point p1 on (0,0), and then make it's ending
+point p2 active from p1's symmetrical location to approach p1, then for every p1, p2, I fixed the second 
+segment's first point p3 on (0, 10), then putted p4 same operation with p2.
+
+* the code of creating test haversine case is [tc_equator.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_equator.cpp)
+* the code of tesr haversine formula is [testcase_begin_equator.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/testcase_begin_equator.cpp), 
+**I output the result if haversine calculation is different from vincenty calculation.** 
+* the input file is [tc_begin_equator.in](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_begin_equator.in), and the output file is [tc_begin_equator.out](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_begin_equator.out)
+* As we can see for segments close to equator with latitude less than 23 the haversine suffices for comparison, 
+
+For flat_approximation:
+I used the same method to create test cases, but the difference is I made p3 equal to p1.
+* the code of creating test flat_approximiation case is [tc_equator_flat.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_equator_flat.cpp)
+* the code of tesr haversine formula is [testcase_begin_equator_flat.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/testcase_begin_equator_flat.cpp), 
+**I output the result if haversine calculation is equal to vincenty calculation.** 
+* the input file is [tc_begin_equator_flat.in](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_begin_equator_flat.in), and the output file is [tc_begin_equator_flat.out](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_begin_equator/tc_begin_equator_flat.out)
+* As we can see for segments close to equator use flat_approximiation have more complicated, may be it related to subtraction of the length of two segments, I need to make it clearer.
+#### Question
+* [ ] In http://www.edwilliams.org/avform.htm#flat there is a fixed point used. In your example that fixed point is (0,0) right? What happens if you use another fixed point e.g. (0,k) for k=0,1,...,90 ? 
 # Week 8
+This week I asked Vissarion for 10 days off because of my sickness, after that I came back and worked harder to finished the task.
 # Week 9
+### Improve flat_approximation
+* [ ] There are repeated parts in my formula, to avoid this we have functions ;)
+* [ ] The formula in http://www.edwilliams.org/avform.htm#flat is defined for two points p0=(lon0,lat0) (which is the fixed point) and p=(lon,lat). So then when you have the formula you should call it with p1,p2 first
+and p1,p4 then compare.
+* [ ] Get your parameters like radius from the input spheroid and note handwritten 
+       r.e. use get_radius<>(spheroid)on.hpp
+### Learn and optimize Andoyer distance 2
+#### Goal
+* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
+* We can not Calculate with The Area of a Sector of an Ellipse for:
+> On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
 # Week 10
 # Week 11
 # Week 12
