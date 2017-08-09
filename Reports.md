@@ -25,7 +25,7 @@
     * [Implement compare_distance headers](#implement-compare_distance-headers)
 * [Week 6](#week-6)
     * [Improve Proposal with Vissarion's comment 3](#improve-proposal-with-vissarions-comment-3)
-    * [Learn and optimize Andoyer distance 1](#Learn-and-optimize-andoyer-distance-1)
+    * [Learn and optimize Andoyer distance 1](#learn-and-optimize-andoyer-distance-1)
 * [Week 7](#week-7)
     * [Test Approximations](#test-approximations)
     
@@ -33,7 +33,7 @@
 * [Week 9](#week-9)
     * [Comment](#comment)
     * [Improve flat_approximation](#improve-flat_approximation)
-    * [Learn and optimize Andoyer distance 2](#Learn-and-optimize-andoyer-distance-2)
+    * [Learn and optimize Andoyer distance 2](#learn-and-optimize-andoyer-distance-2)
 * [Week 10](#week-10)
 * [Week 11](#week-11)
 * [Week 12](#week-12)
