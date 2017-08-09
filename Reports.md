@@ -31,6 +31,7 @@
     
 * [Week 8](#week-8)
 * [Week 9](#week-9)
+    * [Comment](#comment)
     * [Improve flat_approximation](#improve-flat_approximation)
     * [Learn and optimize Andoyer distance 2](#Learn-and-optimize-andoyer-distance-2)
 * [Week 10](#week-10)
@@ -266,6 +267,8 @@ I used the same method to create test cases, but the difference is I made p3 equ
 # Week 8
 This week I asked Vissarion for 10 days off because of my sickness, after that I came back and worked harder to finished the task.
 # Week 9
+### Comment
+Remember that your final goal is to have a faster way to compare lengths of segments(mostly care about one common point ie. p1=p3). If you can have it for some specific inputs only, it's a partial solution which is not bad. Also if some solution e.g. haversine does not work for some inputs this sis also interesting should be noted down.
 ### Improve flat_approximation
 * [ ] There are repeated parts in my formula, to avoid this we have functions ;)
 * [ ] The formula in http://www.edwilliams.org/avform.htm#flat is defined for two points p0=(lon0,lat0) (which is the fixed point) and p=(lon,lat). So then when you have the formula you should call it with p1,p2 first
