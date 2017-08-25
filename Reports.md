@@ -309,6 +309,7 @@ and p1,p4 then compare.
 ~~-- area of a sector of the ellipse~~
 
 -- comparable andoyer
+
 **Add:**
 **-- comparable lambert**
 ### Learn Unit Test and Documentation
@@ -317,12 +318,12 @@ and p1,p4 then compare.
 * [x] Build documentation local and finish configure the environment by following docs [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
 * Put a bug of Documents: [Some problem in Generating and Improving Documentation #414](https://github.com/boostorg/geometry/issues/414)
 ### Issues from learing or contribution 2
-1. Add issue on boost/geometry:
+##### Add issue on boost/geometry:
 https://github.com/boostorg/geometry/issues/414
 
 UPDATE: Successfully fixed
 
-2. Fix error:
+##### Fix error:
 ```
 pyconfig.h no such file or directory boost
 ```
@@ -331,7 +332,7 @@ with:
 sudo apt-get python-dev install
 ```
 
-3. Add PATH in ~/.bashrc:
+##### Add PATH in ~/.bashrc:
 ```
 export http_proxy=http://localhost:8123
 export INCLUDE=/home/rylynnn/boost:$INCLUDE
@@ -341,7 +342,7 @@ export BOOST_ROOT=/home/rylynnn/boost:$BOOST_ROOT
 export PATH=/home/rylynnn/boost:/home/rylynnn/boost/dist/bin:/home/rylynnn/bin:/home/rylynnn/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/rylynnn/.vimpkg/bin
 ```
 
-4. Inverse problem
+#### Inverse problem
 * [x] Learn the geodetic forward and inverse problems from [inverse problem](https://en.wikipedia.org/wiki/Inverse_problem)
 # Week 11
 ### Learn and implement Andoyer and Lambert
