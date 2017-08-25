@@ -28,14 +28,19 @@
     * [Learn and optimize Andoyer distance 1](#learn-and-optimize-andoyer-distance-1)
 * [Week 7](#week-7)
     * [Test Approximations](#test-approximations)
-    
+    * [Issues from learing or contribution 1](#issues-from-learing-or-contribution-1)
 * [Week 8](#week-8)
 * [Week 9](#week-9)
     * [Comment](#comment)
     * [Improve flat_approximation](#improve-flat_approximation)
     * [Learn and optimize Andoyer distance 2](#learn-and-optimize-andoyer-distance-2)
 * [Week 10](#week-10)
+    * [Implement area of a sector of the ellipse](#implement-area-of-a-sector-of-the-ellipse)
+    * [Learn Unit Test and Documentation](#learn-unit-test-and-documentation)
+    * [Issues from learing or contribution 2](#issues-from-learing-or-contribution-2)
 * [Week 11](#week-11)
+    * [Learn and implement Andoyer and Lambert](#learn-and-implement-andoyer-and-lambert)
+    * [Test result of Andoyer and Lambert](#test-result-of-andoyer-and-lambert)
 * [Week 12](#week-12)
 
 ## Pre Bonding
@@ -294,25 +299,30 @@ and p1,p4 then compare.
 # Week 10
 ### Implement area of a sector of the ellipse
 ~~* [ ] Implement area of a sector of the ellipse with Proposal.~~
+
 **Change the goal of project**
 ### Discuss and Refine the Project Goal 3
 * [x] Implement the code
+
 -- flat earth approximation
+
 ~~-- area of a sector of the ellipse~~
+
 -- comparable andoyer
-Add:
--- comparable lambert
+**Add:**
+**-- comparable lambert**
 ### Learn Unit Test and Documentation
 * [x] Learn Documentation from [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
 * [x] Learn to write Jamfile with [Writing Jamfiles](http://www.boost.org/doc/libs/1_33_1/doc/html/bbv2/advanced/jamfiles.html) and [Jamfile](http://www.boost.org/doc/libs/1_33_1/Jamfile)
 * [x] Build documentation local and finish configure the environment by following docs [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
 * Put a bug of Documents: [Some problem in Generating and Improving Documentation #414](https://github.com/boostorg/geometry/issues/414)
 ### Issues from learing or contribution 2
-* Add issue on boost/geometry:
+1. Add issue on boost/geometry:
 https://github.com/boostorg/geometry/issues/414
 
 UPDATE: Successfully fixed
-* Fix error:
+
+2. Fix error:
 ```
 pyconfig.h no such file or directory boost
 ```
@@ -320,7 +330,8 @@ with:
 ```
 sudo apt-get python-dev install
 ```
-* Add PATH in ~/.bashrc:
+
+3. Add PATH in ~/.bashrc:
 ```
 export http_proxy=http://localhost:8123
 export INCLUDE=/home/rylynnn/boost:$INCLUDE
@@ -329,7 +340,8 @@ export BOOST_ROOT=/home/rylynnn/boost:$BOOST_ROOT
 
 export PATH=/home/rylynnn/boost:/home/rylynnn/boost/dist/bin:/home/rylynnn/bin:/home/rylynnn/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/rylynnn/.vimpkg/bin
 ```
-* Inverse problem
+
+4. Inverse problem
 * [x] Learn the geodetic forward and inverse problems from [inverse problem](https://en.wikipedia.org/wiki/Inverse_problem)
 # Week 11
 ### Learn and implement Andoyer and Lambert
