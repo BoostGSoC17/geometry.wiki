@@ -310,8 +310,8 @@ and p1,p4 then compare.
 
 -- comparable andoyer
 
-**Add:**
-**-- comparable lambert**
+_****_**Add:**_****_
+_****_**-- comparable lambert**_****_
 ### Learn Unit Test and Documentation
 * [x] Learn Documentation from [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
 * [x] Learn to write Jamfile with [Writing Jamfiles](http://www.boost.org/doc/libs/1_33_1/doc/html/bbv2/advanced/jamfiles.html) and [Jamfile](http://www.boost.org/doc/libs/1_33_1/Jamfile)
