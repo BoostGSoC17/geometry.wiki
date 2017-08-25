@@ -214,12 +214,12 @@ Issue from learning:
 * [cartesine_distance.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/cartesine_distance.hpp)
 # Week 6
 ### Improve Proposal with Vissarion's comment 3
-* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
+* [x] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
 * We can not Calculate with The Area of a Sector of an Ellipse for:
 > On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
 ### Learn and optimize Andoyer distance 1
 #### Goal
-* [ ] Could we chop out some trigonometric or other functions to create a comparable andoyer?
+* [x] Could we chop out some trigonometric or other functions to create a comparable andoyer?
 #### Report
 * _http://nacc.upc.es/tierra/node16.html_ I can not open this link.
 * _http://sci.tech-archive.net/Archive/sci.geo.satellite-nav/2004-12/2724.html_ I can not understand the formulas, do they write in LeTaX?
@@ -264,22 +264,104 @@ I used the same method to create test cases, but the difference is I made p3 equ
 * As we can see for segments close to equator use flat_approximiation have more complicated, may be it related to subtraction of the length of two segments, I need to make it clearer.
 #### Question
 * [ ] In http://www.edwilliams.org/avform.htm#flat there is a fixed point used. In your example that fixed point is (0,0) right? What happens if you use another fixed point e.g. (0,k) for k=0,1,...,90 ? 
+### Issues from learing or contribution 1
+##### Guidelines for Developers
+* Do not know the meaning of
+> References and pointers should be formatted emphasizing type, not syntax:
+> ```
+> T const& t;
+> T* t;
+> T* const t;
+> T const* t;
+> T const* const t;
+> ```
 # Week 8
 This week I asked Vissarion for 10 days off because of my sickness, after that I came back and worked harder to finished the task.
 # Week 9
 ### Comment
 Remember that your final goal is to have a faster way to compare lengths of segments(mostly care about one common point ie. p1=p3). If you can have it for some specific inputs only, it's a partial solution which is not bad. Also if some solution e.g. haversine does not work for some inputs this sis also interesting should be noted down.
 ### Improve flat_approximation
-* [ ] There are repeated parts in my formula, to avoid this we have functions ;)
+* [x] There are repeated parts in my formula, to avoid this we have functions ;)
 * [ ] The formula in http://www.edwilliams.org/avform.htm#flat is defined for two points p0=(lon0,lat0) (which is the fixed point) and p=(lon,lat). So then when you have the formula you should call it with p1,p2 first
 and p1,p4 then compare.
-* [ ] Get your parameters like radius from the input spheroid and note handwritten 
+* [x] Get your parameters like radius from the input spheroid and note handwritten 
        r.e. use get_radius<>(spheroid)on.hpp
 ### Learn and optimize Andoyer distance 2
 #### Goal
-* [ ] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
+* [x] Learn Andoyer distance with [Geographic Distance and Azimuth Calculations](http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm)
 * We can not Calculate with The Area of a Sector of an Ellipse for:
 > On the surface of a sphere, geodesics lie along great circles (i.e. a circle with its center at the center of the sphere). An ellipsoid geodesic is a minimum-distance path on an ellipsoid, and you might be tempted to think it's a great-ellipse (an ellipse where the center of the ellipse is located at the center of the Earth). If you think it's a great-ellipse, you are right in some cases; in other cases, it is not an ellipse but an ill-defined oval of some sort. 
 # Week 10
+### Implement area of a sector of the ellipse
+~~* [ ] Implement area of a sector of the ellipse with Proposal.~~
+**Change the goal of project**
+### Discuss and Refine the Project Goal 3
+* [x] Implement the code
+-- flat earth approximation
+~~-- area of a sector of the ellipse~~
+-- comparable andoyer
+Add:
+-- comparable lambert
+### Learn Unit Test and Documentation
+* [x] Learn Documentation from [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
+* [x] Learn to write Jamfile with [Writing Jamfiles](http://www.boost.org/doc/libs/1_33_1/doc/html/bbv2/advanced/jamfiles.html) and [Jamfile](http://www.boost.org/doc/libs/1_33_1/Jamfile)
+* [x] Build documentation local and finish configure the environment by following docs [Generating and Improving Documentation](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
+* Put a bug of Documents: [Some problem in Generating and Improving Documentation #414](https://github.com/boostorg/geometry/issues/414)
+### Issues from learing or contribution 2
+* Add issue on boost/geometry:
+https://github.com/boostorg/geometry/issues/414
+
+UPDATE: Successfully fixed
+* Fix error:
+```
+pyconfig.h no such file or directory boost
+```
+with:
+```
+sudo apt-get python-dev install
+```
+* Add PATH in ~/.bashrc:
+```
+export http_proxy=http://localhost:8123
+export INCLUDE=/home/rylynnn/boost:$INCLUDE
+export LIBRARY_PATH=/home/rylynnn/boost/stage/lib:$LIBRARY_PATH
+export BOOST_ROOT=/home/rylynnn/boost:$BOOST_ROOT
+
+export PATH=/home/rylynnn/boost:/home/rylynnn/boost/dist/bin:/home/rylynnn/bin:/home/rylynnn/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/rylynnn/.vimpkg/bin
+```
+* Inverse problem
+* [x] Learn the geodetic forward and inverse problems from [inverse problem](https://en.wikipedia.org/wiki/Inverse_problem)
 # Week 11
+### Learn and implement Andoyer and Lambert
+#### Implement of Andoyer and Lambert:
+* [compare_length_andoyer.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_andoyer.hpp)
+* [compare_length_lambert.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_lambert.hpp)
+
+#### Reference:
+https://archive.fosdem.org/2017/schedule/event/geo_boost_geography/attachments/slides/1748/export/events/attachments/geo_boost_geography/slides/1748/FOSDEM17_vissarion.pdf
+Andoyer:
+http://www.codeguru.com/cpp/cpp/algorithms/article.php/c5115/Geographic-Distance-and-Azimuth-Calculations.htm
+http://jmst.ntou.edu.tw/marine/21-3/287-299.pdf
+Lambert:
+http://www.ilouzhu.com/yuedu/9vnt.html
+http://jmst.ntou.edu.tw/marine/21-3/287-299.pdf
+
+### Test result of Andoyer and Lambert
+#### Test Andoyer
+https://github.com/BoostGSoC17/geometry/tree/feature/filter/example/test_approximation/test_andoyer
+* The code of test andoyer:[test_andoyer.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_andoyer/test_andoyer.cpp)
+* I random almost 10000 test case to test the code, and the result is:
+```
+The number of testcase:98367
+The number of different result:24366
+```
+#### Test Andoyer
+https://github.com/BoostGSoC17/geometry/tree/feature/filter/example/test_approximation/test_lambert
+* The code of test lambert:[test_lambert.cpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/example/test_approximation/test_lambert/test_lambert.cpp)
+* I random almost 10000 test case to test the code, and the result is:
+```
+The number of testcase:98367
+The number of different result:24406
+```
+**To make the test more convenient, I implement a header of comparable vincenty: [compare_length_vincenty.hpp](https://github.com/BoostGSoC17/geometry/blob/feature/filter/include/boost/geometry/formulas/compare_length_vincenty.hpp)**
 # Week 12
