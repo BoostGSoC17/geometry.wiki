@@ -6,6 +6,6 @@
 
 [feature/filter](https://github.com/BoostGSoC17/geometry/tree/feature/filter)
 
-### Programming Compentency Test
+### Programming Competency Test
 
 [Rylynnn/GSoC2017](https://github.com/Rylynnn/GSoC2017)
