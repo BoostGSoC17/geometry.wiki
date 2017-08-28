@@ -25,6 +25,10 @@ All the branch information during the whole process of GSoC 2017, including form
 #### Commit List
 All commits I have done can be found from here:
 * [Commit List](https://github.com/BoostGSoC17/geometry/commits/feature/filter)
+#### Issues and Milestones
+Open and closed issues recorded the problems and the solutions I done during the program. Open and closed milestones cut the works into four sections.
+* [Issues](https://github.com/BoostGSoC17/geometry/issues)
+* [Milestones](https://github.com/BoostGSoC17/geometry/milestones)
 #### Reports
 The weekly reports, which can demonstrate the work that was done during the program.
 * [Reports](https://github.com/BoostGSoC17/geometry/wiki/Reports)
